@@ -1,16 +1,58 @@
-# React + Vite
+# NovaLogin – React Login Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+NovaLogin is a simple and modern login application built using React and Node.js. It allows users to log in using their email and password.
 
-Currently, two official plugins are available:
+The project includes frontend validation, backend authentication using mock credentials, and a dashboard page after successful login.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- Vite
+- Tailwind CSS
+- Node.js
+- Express.js
+- React Router
+- Fetch API
 
-## React Compiler
+## Features
+- Modern and responsive login page
+- Email and password input fields
+- Frontend form validation
+- Backend login API integration
+- Mock credential verification
+- Error messages for invalid login
+- Dashboard navigation after successful login
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Test Login Credentials
+- **Email:** admin@gmail.com
+- **Password:** password123
 
-## Expanding the ESLint configuration
+## How to Run the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Frontend:**
+```bash
+npm install
+npm install react-router-dom
+npm run dev
+```
+
+**Backend:**
+
+Open another terminal:
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+## Project Structure
+- `src/Login.jsx` – Login form and validation
+- `src/Dashboard.jsx` – Dashboard page
+- `src/App.jsx` – Application routing
+- `backend/server.js` – Express server and login API
+
+## Note
+This project uses static mock credentials for learning purposes. No database is connected.
+
+## Author
+Created as a practice project to learn React frontend development and Node.js backend API integration.
