@@ -111,11 +111,6 @@ function Login() {
             {loading ? "Logging in..." : "Login"}
           </button>
         </form>
-
-        <p className="text-center text-gray-500 text-sm mt-6">
-          Secure access to your account
-        </p>
-
       </div>
     </div>
   );
